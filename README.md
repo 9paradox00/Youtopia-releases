@@ -2,7 +2,7 @@
 <h1 align="center">Youtopia</h1>
 <p align="center"><a href="README.ru.md">По-русски</a></p>
 
-An unofficial ad-free YouTube client for phones with Android 13 or newer (arm64). Download the latest version:
+An unofficial ad-free YouTube client for phones with Android 7 or newer (arm64). Download the latest version:
 [Youtopia.apk](https://github.com/9paradox00/Youtopia-releases/releases/latest/download/Youtopia.apk).
 Once installed, the app finds new versions here by itself.
 
